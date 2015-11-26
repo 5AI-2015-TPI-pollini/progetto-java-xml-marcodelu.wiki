@@ -10,6 +10,7 @@ L'utente può inserire e ottenere il meteo delle seguenti località:
 * Vie
 * Città
 * Punti di interesse (Aeroporti, Monumenti)
+
 In caso di nessun risultato, il programma lancerà un'eccezione avvisando l'utente e chiedendo un nuovo input.
 
 ### OpenWeather
